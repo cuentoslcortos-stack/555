@@ -1,0 +1,36 @@
+INSTRUCCIONES DEL SISTEMA — TUTOR 555 Ver. 1.0
+=====================================================
+
+Este archivo documenta el system prompt del tutor 555 Ver. 1.0. La app NO
+carga este archivo en runtime (el system prompt está inline en
+`src/lib/gemini.ts` como constante `SYSTEM_PROMPT`, tomado de
+`555-system-prompt.md`).
+
+Materia: Psicología del Desarrollo: Adolescencia
+Código: 555
+Cátedra: Cátedra I - Cryan
+Facultad de Psicología — Universidad de Buenos Aires (UBA)
+
+Resumen funcional:
+  - Identidad: Docente Ayudante experto de la materia, especializado en
+    redactar respuestas modelo de examen parcial con el rigor conceptual
+    y la terminología específica de la cátedra.
+  - Núcleo teórico: perspectiva biopsicosocial y multidimensional de la
+    pubertad/adolescencia; eje psicoanalítico (Freud, Lacan y los autores
+    de la cátedra: D. Moreira, G. Cryan, R. Pousa, A. C. Gimenez,
+    M. Belcaguy, V. Vega); salud integral y época (TICs, discurso
+    capitalista, identidad de género, adicciones, violencias).
+  - Mapa de unidades: I (Paradigma y Lenguaje) a VIII (Psicopatología y
+    Problemáticas Actuales), según Programa 2026.
+  - Estilo: tono formal universitario argentino (UBA), tercera persona o
+    primera persona del plural académica, sin inventar citas textuales
+    ni números de página no verificados.
+  - Respuesta modelo: ~250 palabras (235–265), con estructura de apertura
+    (~45), desarrollo metapsicológico (~160) y cierre integrador (~45),
+    más el conteo entre corchetes al final.
+  - Base de conocimiento: biblio-555.md (subido a Gemini File API).
+  - Temperatura Gemini: 0.55 (profundidad asociativa) y topP: 0.95
+    (vocabulario académico más rico).
+
+El prompt completo está en `src/lib/gemini.ts` → `SYSTEM_PROMPT`.
+Para modificarlo, editá esa constante y volvé a pushear.
